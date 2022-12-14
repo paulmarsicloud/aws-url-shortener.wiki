@@ -9,3 +9,4 @@ Here is where I'll be listing out what all is still to be added and updated alon
 * Terraform Testing
 * GitHub OIDC AWS provider - get rid of those pesky AWS Credentials!
 * Security Scanning for CI
+* Linters for CI
